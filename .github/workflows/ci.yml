@@ -13,7 +13,7 @@ jobs:
                   php_version: "8.2"
 
             - name: PHPUnit Tests
-              uses: php-actions/phpunit@v2
+              uses: php-actions/phpunit@v4
               with:
                   bootstrap: vendor/autoload.php
                   configuration: phpunit.xml.dist
