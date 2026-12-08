@@ -10,6 +10,9 @@ use PHPUnit\Framework\TestCase;
 use RuntimeException;
 use Unit\Fixtures\InvokableFixture;
 
+/**
+ * @covers \Nordsec\StatusChecker\Services\CallableChecker
+ */
 class CallableCheckerTest extends TestCase
 {
     public static function callableProvider(): iterable
